@@ -1,0 +1,11 @@
+{
+  "name": "invoice-automation-gas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Googleスプレッドシート × GAS で請求書PDFの作成からメール送付までを自動化するサンプル",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "push": "clasp push"
+  },
+  "license": "MIT"
+}
